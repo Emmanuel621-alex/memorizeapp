@@ -1,0 +1,14 @@
+C:\memorizeapp\ScriptureMemorizer\bin\Debug\net9.0\ScriptureMemorizer.exe
+C:\memorizeapp\ScriptureMemorizer\bin\Debug\net9.0\ScriptureMemorizer.deps.json
+C:\memorizeapp\ScriptureMemorizer\bin\Debug\net9.0\ScriptureMemorizer.runtimeconfig.json
+C:\memorizeapp\ScriptureMemorizer\bin\Debug\net9.0\ScriptureMemorizer.dll
+C:\memorizeapp\ScriptureMemorizer\bin\Debug\net9.0\ScriptureMemorizer.pdb
+C:\memorizeapp\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\memorizeapp\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.AssemblyInfoInputs.cache
+C:\memorizeapp\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.AssemblyInfo.cs
+C:\memorizeapp\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.csproj.CoreCompileInputs.cache
+C:\memorizeapp\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.dll
+C:\memorizeapp\ScriptureMemorizer\obj\Debug\net9.0\refint\ScriptureMemorizer.dll
+C:\memorizeapp\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.pdb
+C:\memorizeapp\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.genruntimeconfig.cache
+C:\memorizeapp\ScriptureMemorizer\obj\Debug\net9.0\ref\ScriptureMemorizer.dll
